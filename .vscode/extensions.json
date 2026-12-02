@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "CucumberOpen.cucumber-official",
+    "esbenp.prettier-vscode",
+    "oderwat.indent-rainbow",
+    "PKief.material-icon-theme",
+    "GitHub.github-vscode-theme"
+  ]
+}
